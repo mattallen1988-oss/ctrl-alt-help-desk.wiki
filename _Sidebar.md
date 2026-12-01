@@ -9,3 +9,5 @@
 - [Integrations](Integrations)
 - [Security and Admin](Security-and-Admin)
 - [Reports](Reports)
+
+- [Automation and Governance](Automation-and-Governance)
