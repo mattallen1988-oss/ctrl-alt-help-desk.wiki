@@ -11,3 +11,4 @@
 - [Reports](Reports)
 
 - [Automation and Governance](Automation-and-Governance)
+- [Gantt and Budgets](Gantt-and-Budgets)
